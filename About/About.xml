@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Shadow Redux</name>
+  <packageId>archdukejim.shadowredux</packageId>
+  <author>archdukejim</author>
+  <supportedVersions>
+    <li>1.6</li>
+  </supportedVersions>
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>brrainz.harmony</li>
+  </loadAfter>
+  <description>A redux of roof, wall, and mountain shadows for RimWorld — a height-field, sun-directional shadow system.
+
+Every cell is given a height (roof type + stepped mountain growth) and casts a sun-directional shadow whose length scales with that height; overlapping shadows darken naturally. Roofed rooms get a soft roof overlay so you can read roofs at a glance.
+
+All effects are render-only and configurable in the mod settings.</description>
+</ModMetaData>

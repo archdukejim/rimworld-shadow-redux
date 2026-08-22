@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ShadowRedux_RoofOverlay>Roof overlay</ShadowRedux_RoofOverlay>
+  <ShadowRedux_RoofOverlay_LitAware>Any lighting in room (default) — hides under light, like vanilla</ShadowRedux_RoofOverlay_LitAware>
+  <ShadowRedux_RoofOverlay_AlwaysOn>Always on — roofs always tinted</ShadowRedux_RoofOverlay_AlwaysOn>
+  <ShadowRedux_RoofOverlay_Vanilla>Vanilla — no overlay</ShadowRedux_RoofOverlay_Vanilla>
+  <ShadowRedux_RoofOverlayDesc>A soft dark tint over roofed cells so you can see roofs at a glance. Roofs over walls and doors always stay shadowed. Takes effect immediately.</ShadowRedux_RoofOverlayDesc>
+</LanguageData>
